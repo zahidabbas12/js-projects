@@ -1,0 +1,14 @@
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #111;
+      color: #a10606;
+      font-family: Arial, sans-serif;
+    }
+
+    #clock {
+      font-size: 60px;
+      letter-spacing: 3px;
+    }
