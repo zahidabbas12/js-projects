@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+  }
+
+  .clock {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: #fff;
+    border: 6px solid #000;
+    position: relative;
+  }
+
+  /* Center circle */
+  .center {
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+
+  /* Numbers */
+  .number {
+    position: absolute;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Tick marks */
+  .tick {
+    position: absolute;
+    width: 2px;
+    height: 10px;
+    background: #000;
+    top: 5px;
+    left: 50%;
+    transform-origin: 50% 155px;
+  }
+
+  /* Hands */
+  .hand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: 0% 50%;
+    transform: rotate(90deg);
+  }
+
+  .hour {
+    width: 80px;
+    height: 6px;
+    background: #000;
+  }
+
+  .minute {
+    width: 120px;
+    height: 4px;
+    background: #000;
+  }
+
+  .second {
+    width: 140px;
+    height: 2px;
+    background: red;
+  }
